@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>重走长征路·先锋踏红途 | 红25军长征河南段社会实践</title>
+<meta name="description" content="高校三下乡社会实践团队重走红25军长征河南段，传承红色基因，助力乡村振兴。涵盖实践纪实、长征故事、调研成果、图库、团队风采。">
+<style>/* 占位，主样式由 main.css 提供 */</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=ZCOOL+XiaoWei&family=Ma+Shan+Zheng&family=DIN+Alternate:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+
+<!-- ============================================
+     Logo 区（方案展示 + 实际使用）
+     ============================================ -->
+<div style="position:fixed;top:80px;right:20px;z-index:9999;background:#fff;border:2px solid #D4A24C;border-radius:12px;padding:14px;box-shadow:0 8px 24px rgba(0,0,0,0.15);font-size:12px;max-width:240px;" id="logoPicker">
+  <div style="font-weight:700;color:#8B0000;margin-bottom:8px;font-family:serif;letter-spacing:2px;">🎨 Logo 方案选择</div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+    <div onclick="pickLogo('v1-flag')" data-logo="v1-flag" style="cursor:pointer;padding:6px;border:2px solid transparent;border-radius:6px;text-align:center;transition:all 0.2s;">
+      <div id="preview-v1" style="width:48px;height:48px;margin:0 auto;"></div>
+      <div style="margin-top:4px;color:#666;">方案一</div>
+    </div>
+    <div onclick="pickLogo('v2-seal')" data-logo="v2-seal" style="cursor:pointer;padding:6px;border:2px solid transparent;border-radius:6px;text-align:center;">
+      <div id="preview-v2" style="width:48px;height:48px;margin:0 auto;"></div>
+      <div style="margin-top:4px;color:#666;">方案二</div>
+    </div>
+    <div onclick="pickLogo('v3-shield')" data-logo="v3-shield" style="cursor:pointer;padding:6px;border:2px solid transparent;border-radius:6px;text-align:center;">
+      <div id="preview-v3" style="width:48px;height:48px;margin:0 auto;"></div>
+      <div style="margin-top:4px;color:#666;">方案三</div>
+    </div>
+  </div>
+  <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #ddd;color:#888;font-size:11px;line-height:1.5;">
+    点击切换导航栏 Logo
+  </div>
+</div>
+
+<!-- ============================================
+     Header / Nav
+     ============================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav">
+      <a href="#" class="nav-logo">
+        <span class="nav-logo-mark" id="headerLogo"></span>
+        <span>
+          <div class="nav-logo-text">红  途</div>
+          <div class="nav-logo-sub">重走长征路·先锋踏红途</div>
+        </span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#map">红色图谱</a></li>
+        <li><a href="#stories">长征故事</a></li>
+        <li><a href="#research">调研成果</a></li>
+        <li><a href="#gallery">图库</a></li>
+        <li><a href="#team">团队风采</a></li>
+        <li><a href="#join">资源共建</a></li>
+      </ul>
+      <div class="nav-tools">
+        <a href="#" class="nav-search" title="搜索">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+        </a>
+        <a href="#" class="nav-lang" title="English">EN</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================
+     Hero Section
+     ============================================ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-stars" id="heroStars"></div>
+  <div class="hero-ribbon"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      <span>2026 暑期三下乡社会实践</span>
+    </div>
+    <h1>重走长征路</h1>
+    <div class="hero-subtitle">先 锋 踏 红 途</div>
+    <div class="hero-tagline">传承红色基因 · 助力乡村振兴 · 赓续红色血脉</div>
+
+    <div class="hero-actions">
+      <a href="#map" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        探索红色图谱
+      </a>
+      <a href="#" class="btn btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polygon points="5 3 19 12 5 21 5 3"/>
+        </svg>
+        观看出征视频
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-suffix="+">0</div>
+        <div class="hero-stat-label">走访遗址</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-suffix="">0</div>
+        <div class="hero-stat-label">宣讲场次</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-suffix="">0</div>
+        <div class="hero-stat-label">调研点位</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-suffix="">0</div>
+        <div class="hero-stat-label">媒体报道</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num" data-suffix="天">0</div>
+        <div class="hero-stat-label">实践时长</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 5v14M19 12l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============================================
+     头条要闻 Ticker
+     ============================================ -->
+<section class="ticker">
+  <div class="container">
+    <div class="ticker-inner">
+      <div class="ticker-label">头条</div>
+      <div class="ticker-track">
+        <div class="ticker-list">
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-08</span>
+            <span class="ticker-item-tag">置顶</span>
+            <span>我校"红途"实践团出征仪式在何家冲举行</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-10</span>
+            <span class="ticker-item-tag">推荐</span>
+            <span>独树镇七里岗：致敬红25军长征关键一战</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-12</span>
+            <span class="ticker-item-tag">活动</span>
+            <span>兰草村口述史采集：听老党员讲红军故事</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-14</span>
+            <span class="ticker-item-tag">调研</span>
+            <span>红色资源保护现状调研报告（初稿）出炉</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-15</span>
+            <span class="ticker-item-tag">原创</span>
+            <span>原创歌剧《红星照我去战斗》首演圆满成功</span>
+          </a>
+          <!-- 复制一份用于无缝循环 -->
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-08</span>
+            <span class="ticker-item-tag">置顶</span>
+            <span>我校"红途"实践团出征仪式在何家冲举行</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-10</span>
+            <span class="ticker-item-tag">推荐</span>
+            <span>独树镇七里岗：致敬红25军长征关键一战</span>
+          </a>
+          <a href="#" class="ticker-item">
+            <span class="ticker-item-date">07-12</span>
+            <span class="ticker-item-tag">活动</span>
+            <span>兰草村口述史采集：听老党员讲红军故事</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     数字看板 Stats Panel
+     ============================================ -->
+<section class="stats-panel">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div class="stat-num" data-suffix="+">20</div>
+        <div class="stat-label">红色遗址走访</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>
+          </svg>
+        </div>
+        <div class="stat-num" data-suffix="">12</div>
+        <div class="stat-label">党史宣讲场次</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+          </svg>
+        </div>
+        <div class="stat-num" data-suffix="">8</div>
+        <div class="stat-label">调研点位</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10l6 6v8a2 2 0 0 1-2 2z"/>
+          </svg>
+        </div>
+        <div class="stat-num" data-suffix="">35</div>
+        <div class="stat-label">媒体报道</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     红色图谱 - 核心交互模块
+     ============================================ -->
+<section class="map-section" id="map">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">RED ATLAS</div>
+      <h2 class="sec-title">
+        <span class="sec-title-deco">红色图谱 · 数字地图</span>
+      </h2>
+      <p class="sec-sub">河南省 · 红25军长征重要遗址分布</p>
+    </div>
+
+    <div class="map-wrap">
+      <!-- 左侧：城市列表 -->
+      <aside class="map-side" id="mapCityList">
+        <div class="map-side-title">遗址城市</div>
+        <!-- 动态生成 -->
+      </aside>
+
+      <!-- 中间：地图 -->
+      <div class="map-main">
+        <div class="map-breadcrumb" id="mapBreadcrumb">
+          <a href="#" onclick="resetMap()">中国</a>
+          <span class="sep">/</span>
+          <span class="current">河南省</span>
+        </div>
+        <div id="mapChart"></div>
+        <div class="map-legend">
+          <div class="map-legend-item">
+            <span class="map-legend-dot" style="background:#D4A24C;color:#D4A24C;"></span>
+            长征出发地
+          </div>
+          <div class="map-legend-item">
+            <span class="map-legend-dot" style="background:#C8102E;color:#C8102E;"></span>
+            经典战役
+          </div>
+          <div class="map-legend-item">
+            <span class="map-legend-dot" style="background:#E63946;color:#E63946;"></span>
+            宿营旧址
+          </div>
+          <div class="map-legend-item">
+            <span class="map-legend-dot" style="background:#8B0000;color:#8B0000;"></span>
+            军部旧址
+          </div>
+          <div class="map-legend-item">
+            <span class="map-legend-dot" style="background:#A87C2A;color:#A87C2A;"></span>
+            革命遗址
+          </div>
+        </div>
+        <div class="map-cta">
+          <a href="#" class="btn btn-outline" style="background:rgba(0,0,0,0.6);border-color:#D4A24C;color:#D4A24C;">查看完整地图 →</a>
+        </div>
+      </div>
+
+      <!-- 右侧：景点列表 -->
+      <aside class="map-side" id="mapSiteList">
+        <div class="map-side-title">全部遗址（6）</div>
+        <!-- 动态生成 -->
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     探索更多
+     ============================================ -->
+<section class="section">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">EXPLORE MORE</div>
+      <h2 class="sec-title">
+        <span class="sec-title-deco">探 索 更 多</span>
+      </h2>
+      <p class="sec-sub">深入了解红25军长征的伟大征程</p>
+    </div>
+
+    <div class="news-grid" style="grid-template-columns:repeat(3,1fr);">
+      <a href="#stories" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#C8102E,#8B0000);">
+          <div class="news-card-img-icon" style="color:#FFD700;opacity:0.6;">📖</div>
+          <div class="news-card-tag">STORIES</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>长征故事</span>
+            <span>·</span>
+            <span>12 篇文章</span>
+          </div>
+          <h3 class="news-card-title">英雄人物 · 经典战役 · 军民鱼水情</h3>
+          <p class="news-card-excerpt">从红25军军长程子华到货郎陈廷贤，讲述长征路上那些感人至深的人物故事。</p>
+          <div class="news-card-foot">
+            <span style="color:var(--red-primary);font-weight:600;">点击进入 →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#research" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#D4A24C,#A87C2A);">
+          <div class="news-card-img-icon" style="color:#fff;opacity:0.6;">📊</div>
+          <div class="news-card-tag" style="background:var(--gold-deep);">RESEARCH</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>调研成果</span>
+            <span>·</span>
+            <span>6 份报告</span>
+          </div>
+          <h3 class="news-card-title">数据可视化 · 调研报告 · 微课课件</h3>
+          <p class="news-card-excerpt">用数据讲述红色故事，可视化呈现调研发现，提供可复用的党史学习资源。</p>
+          <div class="news-card-foot">
+            <span style="color:var(--red-primary);font-weight:600;">点击进入 →</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#team" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#E63946,#C8102E);">
+          <div class="news-card-img-icon" style="color:#FFD700;opacity:0.6;">👥</div>
+          <div class="news-card-tag">TEAM</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span>团队风采</span>
+            <span>·</span>
+            <span>15 名队员</span>
+          </div>
+          <h3 class="news-card-title">出征日志 · 原创歌剧 · 幕后花絮</h3>
+          <p class="news-card-excerpt">15位队员，6大岗位分组，记录每一份感悟，见证每一刻成长。</p>
+          <div class="news-card-foot">
+            <span style="color:var(--red-primary);font-weight:600;">点击进入 →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     团队动态 News
+     ============================================ -->
+<section class="section" style="background:var(--red-wash);" id="news">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">TEAM NEWS</div>
+      <h2 class="sec-title">
+        <span class="sec-title-deco">团 队 动 态</span>
+      </h2>
+      <p class="sec-sub">最新实践纪实 · 出征日志 · 媒体报道</p>
+    </div>
+
+    <div class="news-grid">
+      <a href="#" class="news-card">
+        <div class="news-card-img">
+          <div class="news-card-img-icon">📸</div>
+          <div class="news-card-tag">实践纪实</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-15</span>
+            <span>·</span>
+            <span>何家冲</span>
+          </div>
+          <h3 class="news-card-title">何家冲：站在红25军出发地的那一刻</h3>
+          <p class="news-card-excerpt">2980余名红军将士的出发地，80多年后我们踏上了同一片土地。站在何氏祠前，聆听历史的回响...</p>
+          <div class="news-card-foot">
+            <span>实践纪实</span>
+            <span class="news-card-views">👁 1,234</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#D4A24C,#C8102E);">
+          <div class="news-card-img-icon" style="color:#fff;opacity:0.5;">⚔️</div>
+          <div class="news-card-tag">出征日志</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-12</span>
+            <span>·</span>
+            <span>方城县独树镇</span>
+          </div>
+          <h3 class="news-card-title">独树镇七里岗：血与火铸就的丰碑</h3>
+          <p class="news-card-excerpt">1934年11月26日，红25军在这里与敌血战。今天我们来到纪念碑前，重温那段悲壮历史...</p>
+          <div class="news-card-foot">
+            <span>出征日志</span>
+            <span class="news-card-views">👁 2,056</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#E63946,#8B0000);">
+          <div class="news-card-img-icon" style="color:#FFD700;opacity:0.5;">📻</div>
+          <div class="news-card-tag">媒体报道</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-14</span>
+            <span>·</span>
+            <span>中国青年报</span>
+          </div>
+          <h3 class="news-card-title">中国青年报：高校学子重走长征路 赓续红色血脉</h3>
+          <p class="news-card-excerpt">7月14日，中国青年报以"重走长征路·先锋踏红途"为题，专题报道我校"红途"实践团...</p>
+          <div class="news-card-foot">
+            <span>媒体报道</span>
+            <span class="news-card-views">👁 3,891</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#A87C2A,#8B0000);">
+          <div class="news-card-img-icon" style="color:#fff;opacity:0.5;">🎭</div>
+          <div class="news-card-tag">原创歌剧</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-13</span>
+            <span>·</span>
+            <span>兰草村</span>
+          </div>
+          <h3 class="news-card-title">原创歌剧《红星照我去战斗》兰草村首演</h3>
+          <p class="news-card-excerpt">我校歌剧组原创歌剧在兰草村文化广场首演，300余位村民到场观看，反响热烈...</p>
+          <div class="news-card-foot">
+            <span>原创歌剧</span>
+            <span class="news-card-views">👁 1,872</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#C8102E,#D4A24C);">
+          <div class="news-card-img-icon" style="color:#fff;opacity:0.5;">📋</div>
+          <div class="news-card-tag">调研报告</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-11</span>
+            <span>·</span>
+            <span>多地</span>
+          </div>
+          <h3 class="news-card-title">红色资源保护现状调研报告（初稿）发布</h3>
+          <p class="news-card-excerpt">团队历时7天走访5个县市、20余处遗址，形成《河南省红色资源保护现状调研报告》...</p>
+          <div class="news-card-foot">
+            <span>调研报告</span>
+            <span class="news-card-views">👁 985</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="news-card">
+        <div class="news-card-img" style="background:linear-gradient(135deg,#8B0000,#D4A24C);">
+          <div class="news-card-img-icon" style="color:#FFD700;opacity:0.5;">🎤</div>
+          <div class="news-card-tag">宣讲活动</div>
+        </div>
+        <div class="news-card-body">
+          <div class="news-card-meta">
+            <span class="news-card-meta-date">07-09</span>
+            <span>·</span>
+            <span>罗山一中</span>
+          </div>
+          <h3 class="news-card-title">罗山一中宣讲：把长征故事讲给中学生听</h3>
+          <p class="news-card-excerpt">宣讲团来到罗山一中，用鲜活的故事、生动的语言，为200余名师生上了一堂特别的党史课...</p>
+          <div class="news-card-foot">
+            <span>宣讲活动</span>
+            <span class="news-card-views">👁 1,567</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div style="text-align:center;margin-top:var(--sp-7);">
+      <a href="#" class="btn btn-outline">查看全部动态 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     媒体报道 Logo 墙
+     ============================================ -->
+<section class="section-tight" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="sec-header" style="margin-bottom:var(--sp-5);">
+      <div class="sec-tag">MEDIA COVERAGE</div>
+      <h2 class="sec-title" style="font-size:28px;">
+        <span class="sec-title-deco">媒 体 报 道</span>
+      </h2>
+    </div>
+    <div style="display:flex;justify-content:center;align-items:center;gap:var(--sp-6);flex-wrap:wrap;opacity:0.7;">
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">人民网</div>
+      <div style="color:var(--gray-300);">|</div>
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">新华网</div>
+      <div style="color:var(--gray-300);">|</div>
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">光明网</div>
+      <div style="color:var(--gray-300);">|</div>
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">中国青年报</div>
+      <div style="color:var(--gray-300);">|</div>
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">学习强国</div>
+      <div style="color:var(--gray-300);">|</div>
+      <div style="font-family:var(--font-serif);font-weight:700;font-size:20px;color:var(--gray-700);">河南日报</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Footer
+     ============================================ -->
+<footer class="site-footer" id="join">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+          <span id="footerLogo" style="width:56px;height:56px;display:block;"></span>
+          <div>
+            <div style="font-family:var(--font-serif);font-size:24px;font-weight:900;color:#D4A24C;letter-spacing:4px;">红  途</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.4);letter-spacing:2px;">重走长征路·先锋踏红途</div>
+          </div>
+        </div>
+        <p>高校"三下乡"社会实践团队，2026年暑期重走红25军长征河南段（罗山何家冲→卢氏兰草），传承红色基因，助力乡村振兴。</p>
+      </div>
+
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#map">红色图谱</a></li>
+          <li><a href="#stories">长征故事</a></li>
+          <li><a href="#research">调研成果</a></li>
+          <li><a href="#team">团队风采</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>友情链接</h4>
+        <ul>
+          <li><a href="#">学习强国</a></li>
+          <li><a href="#">河南文明网</a></li>
+          <li><a href="#">大别山干部学院</a></li>
+          <li><a href="#">红25军军史馆</a></li>
+          <li><a href="#">信阳红色资源</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#">📧 hongtu@xxx.edu.cn</a></li>
+          <li><a href="#">📱 微信公众号：红途</a></li>
+          <li><a href="#">💬 实践团联络群</a></li>
+          <li><a href="#">📍 河南省信阳市</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 「重走长征路·先锋踏红途」实践团 · 仅供学习交流使用</div>
+      <div style="margin-top:8px;">豫ICP备XXXXXXXX号 · 豫公网安备XXXXXXXXXXXXX号</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ECharts CDN -->
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<!-- 河南地图 GeoJSON - 使用 DataV 公共数据 -->
+<script src="https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json"></script>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
